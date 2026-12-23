@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>
+            HM MOHAN
+        </title>
+        <style>
+            input[type="text"] {
+                background-color: aliceblue;
+            }
+            input[type="text"]:hover {
+                background-color: blueviolet;
+            }
+            button {
+                background-color: aliceblue;
+            }
+            button:hover {
+                background-color: darkgreen;
+            }
+            div p:first-child {
+                background-color: black; 
+            }
+            p:last-child {
+                background-color: blue;
+            }
+            p[class="demo"] {
+                background-color: blueviolet;
+            }
+            section p[class|="demo"] {
+                background-color: blue;
+            }
+            main p[class ^="demo"] {
+                background-color: blueviolet;
+            }
+            code p[class $="san"] {
+                background-color:brown
+            }
+            code i[class*="de"] {
+                background-color: chartreuse;
+            } 
+          </style>
+    </head>
+
+   <body>
+    <!-- [attribute="valve"] -->
+        <form>
+            <p>
+            <label for="name">name</label>
+            <input type="text" id="name" placeholder="enter the name">
+            </p>
+            <button>submit</button>
+            <hr>
+            <div>
+                <p>hello bhai</p>
+                <p class="demo">hello ssss</p>
+                <p>hello mmmmm</p>
+            </div>
+            <hr>
+            <section>
+                <!-- [attribute |="value"]=it works whole word -->
+                <p class="demo san">hello</p>
+                <p class="demo-san">hekk</p>
+                <p class="'demo-sen">hello222</p>
+            </section>
+            <hr>
+            <main>
+                 <!-- [attribute ^="value"]=it works not whole word -->
+                <p class="demo san">hello</p>
+                <p class="demo-san">hekk</p>
+                <p class="'demo-sen">hello222</p>
+            </main>
+            <hr>
+            <code>
+                 <!-- [attribute $="value"]=the value should be last -->
+                <p class="demo san">hello</p>
+                <p class="demo-san">hekk</p>
+                <p class="'demo-sen">hello222</p>
+            </code>
+            <hr>
+            <code>
+                 <!-- [attribute $="value"]=the value should be last -->
+                <i class="demo san">hello</i><br>
+                <i class="demo-san">hekk</i><br>
+                <i class="'demo-sen">hello222</i><br>
+            </code>
+        </form>
+    </body>
+</html>             
