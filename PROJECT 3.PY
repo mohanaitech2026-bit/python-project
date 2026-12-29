@@ -1,7 +1,1 @@
-import random
-import string
-character=string.ascii_letters+string.digits
-password=""
-for i in range(8):
-    password += random.choice(character)
-print("password is : ", password)
+
